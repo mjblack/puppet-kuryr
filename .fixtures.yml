@@ -1,0 +1,22 @@
+# This file can be used to install module dependencies for unit testing
+# See https://github.com/puppetlabs/puppetlabs_spec_helper#using-fixtures for details
+---
+fixtures:
+  repositories:
+    memcached:
+      repo: "https://github.com/saz/puppet-memcached"
+      ref: "v10.0.0"
+    python:
+      repo: "https://github.com/stankevich/puppet-python"
+      ref: "v5.0.0"
+  forge_modules:
+    stdlib: "puppetlabs/stdlib"
+    concat: "puppetlabs/concat"
+    apt: "puppetlabs/apt"
+    openstacklib: "openstack/openstacklib"
+    oslo: "openstack/oslo"
+    mysql: "puppetlabs/mysql"
+    postgresql: "puppetlabs/postgresql"
+    openstack_extras: "openstack/openstack_extras"
+    inifile: "puppetlabs/inifile"
+

@@ -1,0 +1,10 @@
+{
+  "description": "Manage Kuryr CNI plugin",
+  "input_method": "stdin",
+  "parameters": {
+    "action": {
+      "description": "Action to perform",
+      "type": "Enum[status, restart, reload]"
+    }
+  }
+} 

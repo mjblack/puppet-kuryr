@@ -1,0 +1,17 @@
+[Unit]
+Description=Kuryr Kubernetes CNI Plugin
+Documentation=https://docs.openstack.org/kuryr-kubernetes/
+After=network.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+ExecStart=/usr/bin/kuryr-kubernetes --config-file /etc/kuryr/kuryr.conf
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target 
